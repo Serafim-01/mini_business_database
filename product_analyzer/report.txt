@@ -1,0 +1,10 @@
+PRODUCT ANALYSIS REPORT
+Total products: 7
+Inventory value: 11325.00
+Total quantity: 80
+
+LOW STOCK:
+Laptop: 5
+Monitor: 7
+Headphones: 3
+Tablet: 8
